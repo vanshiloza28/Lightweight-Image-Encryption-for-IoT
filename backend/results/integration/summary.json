@@ -1,0 +1,15 @@
+{
+  "input_image": "E:\\Lightweight-IoT-Image-Encryption\\backend\\datasets\\pepper.png",
+  "block_size": 8,
+  "enc_time_ms": 3212.6537000294775,
+  "dec_time_ms": 3549.697699956596,
+  "network_latency_ms": 22.87522727571925,
+  "network_rtt_ms": 23.082599975168705,
+  "validation_exact_match": false,
+  "NPCR": 5.473410609133678e-06,
+  "UACI": 2.339614730963023e-06,
+  "Entropy": 8.025355925886135,
+  "corr_h": 0.05548140365150453,
+  "corr_v": 0.01925545904937181,
+  "corr_d": -0.003785138411008375
+}
